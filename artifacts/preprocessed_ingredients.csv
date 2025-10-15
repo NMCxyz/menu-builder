@@ -1,0 +1,163 @@
+id,ingredient_name,energy,carb,protein,fat,sugar,water,fiber,cost_per_gram,supplier_name,ingredient_name_norm,energy_mismatch_flag
+ing_001,Organic Garlic,149.2,33.1,6.4,0.5,1.0,58.6,2.1,0.0321,Pure Provisions,organic garlic,0
+ing_002,Free-range Chicken,165.3,0.0,31.0,3.6,0.0,65.0,0.0,0.0259,FarmFresh Foods,free range chicken,0
+ing_003,Heirloom Tomato,18.5,3.9,0.9,0.2,2.6,94.5,1.2,0.0089,Nature's Harvest,heirloom tomato,0
+ing_004,Whole Wheat Flour,340.0,72.0,13.2,2.5,0.4,10.3,10.7,0.0032,Wholesome Wholesalers,whole wheat flour,0
+ing_005,Extra Virgin Olive Oil,884.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0198,Global Gourmet,extra virgin olive oil,0
+ing_006,Organic Spinach,23.0,3.6,2.9,0.4,0.4,91.4,2.2,0.0076,FarmFresh Foods,organic spinach,0
+ing_007,Wild Rice,357.0,74.9,14.7,1.1,0.7,9.3,6.2,0.0129,Nature's Harvest,wild rice,0
+ing_008,Fresh Ginger Root,80.0,17.8,1.8,0.8,1.7,79.0,2.0,0.0115,Sustainable Supplies,fresh ginger root,0
+ing_009,Grass-fed Beef,250.0,0.0,26.0,17.0,0.0,56.0,0.0,0.0359,Quality Quotient,grass fed beef,0
+ing_010,Raw Honey,304.0,82.4,0.3,0.0,82.1,17.0,0.2,0.0287,Organic Oasis,raw honey,0
+ing_011,Black Pepper Powder,251.0,64.8,10.4,3.3,0.6,10.5,25.3,0.0492,Culinary Creations,black pepper powder,0
+ing_012,Low-fat Yogurt,63.0,7.0,5.3,1.6,7.0,85.1,0.0,0.0065,Delicious Distributors,low fat yogurt,0
+ing_013,Fresh Lemon Juice,22.0,6.9,0.4,0.2,2.5,92.0,0.3,0.0188,Pure Provisions,fresh lemon juice,1
+ing_014,Raw Almonds,579.0,21.6,21.2,49.9,4.4,4.7,12.5,0.0396,Optimal Offerings,raw almonds,0
+ing_015,Sea Salt,0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.0021,Global Gourmet,sea salt,0
+ing_016,Organic Quinoa,368.0,64.2,14.1,6.1,1.6,13.3,7.0,0.0185,Wholesome Wholesalers,organic quinoa,0
+ing_017,Pasteurized Eggs,143.0,0.7,12.6,9.5,0.4,76.1,0.0,0.0218,FarmFresh Foods,pasteurized eggs,0
+ing_018,Red Bell Pepper,31.0,6.0,1.0,0.3,4.2,92.2,2.1,0.0083,Nature's Harvest,red bell pepper,0
+ing_019,Frozen Blueberries,57.0,14.5,0.7,0.3,10.0,84.2,2.4,0.0165,Fresh Finds,frozen blueberries,0
+ing_020,Greek Yogurt,73.0,3.9,10.2,1.9,3.9,82.6,0.0,0.0105,Delicious Distributors,greek yogurt,0
+ing_021,Brown Rice,362.0,76.2,7.5,2.7,0.5,11.6,3.5,0.0057,Sustainable Supplies,brown rice,0
+ing_022,Sweet Potato,86.0,20.1,1.6,0.1,4.2,77.3,3.0,0.0042,FarmFresh Foods,sweet potato,0
+ing_023,Organic Kale,49.0,8.8,4.3,0.9,2.3,84.5,3.6,0.0128,Nature's Harvest,organic kale,0
+ing_024,Maple Syrup,260.0,67.2,0.0,0.1,60.5,32.5,0.0,0.0326,Pure Provisions,maple syrup,0
+ing_025,White Onion,40.0,9.3,1.1,0.1,4.2,89.1,1.7,0.0033,Quality Quotient,white onion,0
+ing_026,Canned Tuna,116.0,0.0,25.5,1.0,0.0,73.3,0.0,0.0224,Optimal Offerings,canned tuna,0
+ing_027,Dried Basil,233.0,47.8,14.4,4.1,1.7,9.0,37.7,0.0375,Culinary Creations,dried basil,0
+ing_028,Coconut Milk,230.0,5.5,2.3,23.8,5.5,67.6,2.2,0.0136,Global Gourmet,coconut milk,0
+ing_029,Ground Cinnamon,247.0,53.913044,2.6755853,0.8026756,2.2,7.090301,35.518394,0.0248,Spice Specialists,ground cinnamon,0
+ing_030,Wild Salmon,208.0,0.0,20.4,13.4,0.0,64.9,0.0,0.0417,Pure Provisions,wild salmon,0
+ing_031,Red Lentils,352.0,63.4,24.6,1.1,1.8,8.3,10.7,0.0088,Sustainable Supplies,red lentils,0
+ing_032,Sesame Seeds,573.0,23.5,17.7,49.7,0.3,5.0,11.8,0.0215,Wholesome Wholesalers,sesame seeds,0
+ing_033,Avocado,160.0,8.5,2.0,14.7,0.7,73.2,6.7,0.0192,FarmFresh Foods,avocado,0
+ing_034,Balsamic Vinegar,88.0,17.0,0.5,0.0,14.0,82.0,0.0,0.0166,Global Gourmet,balsamic vinegar,0
+ing_035,Plain Tofu,76.0,1.9,8.0,4.2,0.5,84.6,0.3,0.0074,Organic Oasis,plain tofu,0
+ing_036,Roasted Peanuts,587.0,16.1,25.8,49.2,4.7,1.8,8.5,0.0132,Quality Quotient,roasted peanuts,0
+ing_037,Vanilla Extract,288.0,12.7,0.1,0.1,12.7,52.7,0.0,0.0723,Culinary Creations,vanilla extract,1
+ing_038,Green Tea Leaves,1.0,0.2,0.2,0.0,0.0,99.5,0.0,0.0356,Pure Provisions,green tea leaves,1
+ing_039,Smoked Paprika,282.0,43.513298,11.361806,10.475424,9.0,6.4464145,28.203064,0.0296,Spice Specialists,smoked paprika,0
+ing_040,Chia Seeds,486.0,32.50965,12.741313,23.706564,0.0,4.4787645,26.563707,0.0337,Optimal Offerings,chia seeds,0
+ing_041,Feta Cheese,264.0,4.1,14.2,21.3,4.1,55.2,0.0,0.0289,Delicious Distributors,feta cheese,0
+ing_042,Brown Sugar,380.0,98.1,0.1,0.0,97.0,1.3,0.0,0.0078,Wholesome Wholesalers,brown sugar,0
+ing_043,Dried Cranberries,308.0,82.8,0.2,1.4,72.0,13.0,5.3,0.0198,Fresh Finds,dried cranberries,0
+ing_044,Dijon Mustard,66.0,6.6,4.2,3.9,1.8,84.3,2.1,0.0145,Global Gourmet,dijon mustard,0
+ing_045,Shredded Coconut,354.0,15.2,3.3,33.5,6.2,4.4,9.0,0.0207,Tropical Traders,shredded coconut,0
+ing_046,Nutritional Yeast,281.0,33.6,47.2,4.1,3.6,3.0,24.1,0.0386,Vegan Vitals,nutritional yeast,0
+ing_047,Rolled Oats,389.0,66.3,16.9,6.9,0.0,8.2,10.6,0.0043,Nature's Harvest,rolled oats,0
+ing_048,Pearl Barley,352.0,73.5,12.5,2.3,0.8,10.0,17.3,0.0061,Sustainable Supplies,pearl barley,0
+ing_049,Frozen Peas,81.0,14.5,5.4,0.4,5.7,79.0,5.1,0.0072,Fresh Finds,frozen peas,0
+ing_050,Canned Chickpeas,139.0,27.0,7.3,2.1,4.8,61.0,8.0,0.0065,Pantry Provisions,canned chickpeas,0
+ing_051,Whole Milk,61.0,4.8,3.3,3.3,5.1,88.1,0.0,0.0046,FarmFresh Foods,whole milk,0
+ing_052,Miso Paste,198.0,26.5,11.8,6.0,6.2,48.0,5.4,0.0265,Global Gourmet,miso paste,0
+ing_053,Dried Oregano,265.0,52.236546,6.8233514,3.2600458,4.0,5.458681,32.221382,0.0312,Spice Specialists,dried oregano,0
+ing_054,Red Wine,85.0,2.6,0.1,0.0,0.6,87.7,0.0,0.0135,Vineyard Values,red wine,1
+ing_055,Black Beans,341.0,62.4,21.6,1.4,2.1,11.0,15.5,0.0077,Pantry Provisions,black beans,0
+ing_056,Pine Nuts,673.0,13.1,13.7,68.4,3.9,2.3,3.7,0.0652,Optimal Offerings,pine nuts,0
+ing_057,Fresh Rosemary,131.0,20.7,3.3,5.9,0.0,67.8,14.1,0.0387,Herb Haven,fresh rosemary,0
+ing_058,Tahini,595.0,21.2,17.0,53.8,0.7,3.0,9.3,0.0237,Global Gourmet,tahini,0
+ing_059,Curry Powder,325.0,38.926178,9.597316,9.395973,3.2,6.375839,35.7047,0.0318,Spice Specialists,curry powder,0
+ing_060,Flax Seeds,534.0,23.381878,14.805825,34.1424,1.6,5.582525,22.08738,0.0243,Nutritional Necessities,flax seeds,0
+ing_061,Cottage Cheese,98.0,3.4,11.1,4.3,3.1,80.0,0.0,0.0098,Delicious Distributors,cottage cheese,0
+ing_062,Agave Nectar,310.0,76.4,0.1,0.1,68.0,22.9,0.2,0.0352,Sweet Solutions,agave nectar,0
+ing_063,Dried Thyme,276.0,51.07741,7.26257,5.9058256,1.7,6.2250595,29.529129,0.0396,Herb Haven,dried thyme,0
+ing_064,Cumin Seeds,375.0,44.2,17.8,22.3,2.3,8.1,10.5,0.0279,Spice Specialists,cumin seeds,0
+ing_065,Red Kidney Beans,337.0,61.3,22.5,1.1,2.0,11.8,15.2,0.0081,Pantry Provisions,red kidney beans,0
+ing_066,Heavy Cream,340.0,2.8,2.0,37.0,2.8,57.7,0.0,0.0157,FarmFresh Foods,heavy cream,0
+ing_067,Fresh Mint Leaves,70.0,14.8,3.8,0.9,0.0,78.7,8.0,0.0324,Herb Haven,fresh mint leaves,0
+ing_068,Apple Cider Vinegar,21.0,0.9,0.0,0.0,0.4,93.8,0.0,0.0129,Pure Provisions,apple cider vinegar,1
+ing_069,Green Lentils,352.0,63.4,24.6,1.1,1.8,8.3,10.7,0.0092,Sustainable Supplies,green lentils,0
+ing_070,Capers,23.0,4.9,2.4,0.9,0.4,87.9,3.2,0.0312,Global Gourmet,capers,1
+ing_071,Firm Tofu,144.0,4.0,15.6,8.7,1.3,70.6,2.3,0.0108,Organic Oasis,firm tofu,0
+ing_072,Rice Vinegar,30.0,5.8,0.4,0.0,0.0,93.4,0.0,0.0115,Global Gourmet,rice vinegar,0
+ing_073,Buckwheat Flour,335.0,71.5,12.6,3.1,2.6,10.7,10.0,0.0097,Wholesome Wholesalers,buckwheat flour,0
+ing_074,Sun-dried Tomatoes,258.0,55.8,14.1,3.0,38.4,16.0,12.3,0.0284,Mediterranean Masters,sun dried tomatoes,0
+ing_075,White Miso,198.0,26.5,11.8,6.0,6.2,48.0,5.4,0.0273,Global Gourmet,white miso,0
+ing_077,Roasted Garlic,149.2,33.1,6.4,0.5,1.0,58.6,2.1,0.0347,Pure Provisions,roasted garlic,0
+ing_078,Dried Shiitake Mushrooms,296.0,75.1,9.6,1.0,2.5,9.5,11.5,0.0532,Gourmet Goods,dried shiitake mushrooms,0
+ing_079,Flaxseed Oil,884.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0495,Nutritional Necessities,flaxseed oil,0
+ing_080,Dried Apricots,241.0,62.6,3.4,0.5,53.4,30.9,7.3,0.0218,Fresh Finds,dried apricots,0
+ing_081,Organic Tempeh,193.0,7.7,20.3,10.8,0.0,60.3,0.0,0.0149,Vegan Vitals,organic tempeh,0
+ing_082,Oat Milk,48.0,7.9,1.3,1.5,4.0,89.0,0.7,0.0092,Plant Provisions,oat milk,0
+ing_083,Fresh Sage,315.0,45.570564,7.9579573,9.609609,1.7,6.606606,30.25525,0.0397,Herb Haven,fresh sage,0
+ing_084,Cocoa Powder,228.0,45.447414,15.384617,10.753532,1.8,2.3547883,26.059656,0.0186,Sweet Solutions,cocoa powder,1
+ing_085,Fresh Turmeric Root,354.0,77.1,7.8,3.3,3.2,6.0,21.1,0.0287,Spice Specialists,fresh turmeric root,0
+ing_086,Seaweed Nori,35.0,5.8,5.8,0.3,0.5,85.0,0.5,0.0576,Global Gourmet,seaweed nori,1
+ing_087,Dried Dates,282.0,75.0,2.5,0.4,63.4,21.3,8.0,0.0246,Fresh Finds,dried dates,0
+ing_088,Ghee,900.0,0.0,0.0,99.9,0.0,0.1,0.0,0.0328,Global Gourmet,ghee,0
+ing_089,Ground Cardamom,311.0,56.00981,8.830744,5.4783316,2.2,6.78659,22.894522,0.0687,Spice Specialists,ground cardamom,0
+ing_090,Golden Raisins,299.0,79.2,3.1,0.5,59.2,15.4,3.7,0.0175,Fresh Finds,golden raisins,0
+ing_091,Coconut Flour,404.0,45.426357,14.96124,9.379846,17.8,3.1007752,27.131783,0.0213,Wholesome Wholesalers,coconut flour,0
+ing_092,Arrowroot Powder,357.0,88.2,0.3,0.1,0.0,11.4,3.4,0.0193,Pantry Provisions,arrowroot powder,0
+ing_093,Red Cabbage,31.0,7.4,1.4,0.2,3.8,90.4,2.1,0.0042,FarmFresh Foods,red cabbage,0
+ing_094,Cashew Butter,593.0,29.8,17.0,49.2,5.6,2.0,3.0,0.0457,Nutritional Necessities,cashew butter,0
+ing_095,Dried Bay Leaves,313.0,60.80526,6.2448645,6.9022183,3.2,4.4371405,21.610518,0.0323,Herb Haven,dried bay leaves,0
+ing_096,Barley Malt Syrup,320.0,78.0,0.0,0.0,52.0,21.0,0.0,0.0163,Sweet Solutions,barley malt syrup,0
+ing_097,Star Anise,337.0,60.509552,7.563694,12.738853,0.0,7.563694,11.624204,0.0502,Spice Specialists,star anise,0
+ing_098,Sweet White Rice Flour,364.0,80.0,6.0,1.4,0.1,11.9,2.4,0.0095,Wholesome Wholesalers,sweet white rice flour,0
+ing_099,Wasabi Paste,184.0,27.7,6.2,9.4,3.0,54.0,7.8,0.0486,Global Gourmet,wasabi paste,0
+ing_100,Red Pepper Flakes,318.0,46.738235,9.909166,14.285714,10.3,6.606111,22.460777,0.0267,Spice Specialists,red pepper flakes,0
+ing_101,Sriracha Sauce,90.0,20.0,1.5,0.6,15.0,77.0,1.0,0.0152,Global Gourmet,sriracha sauce,0
+ing_102,Canned Coconut Cream,330.0,6.7,3.6,34.7,6.7,53.9,2.2,0.0187,Tropical Traders,canned coconut cream,0
+ing_104,Salted Capers,23.0,4.9,2.4,0.9,0.4,87.9,3.2,0.0327,Mediterranean Masters,salted capers,1
+ing_105,Soy Sauce,53.0,6.7,8.1,0.1,1.0,72.0,0.8,0.0128,Global Gourmet,soy sauce,0
+ing_106,Artichoke Hearts,53.0,11.9,3.3,0.3,1.4,84.0,5.4,0.0203,Mediterranean Masters,artichoke hearts,0
+ing_107,Dried Wild Mushrooms,350.0,47.72897,16.753538,2.3082652,3.3,7.073716,26.135519,0.0612,Gourmet Goods,dried wild mushrooms,0
+ing_108,Rice Paper Wrappers,364.0,84.0,6.7,0.2,0.3,10.0,1.3,0.0129,Global Gourmet,rice paper wrappers,0
+ing_109,Dried Lavender,275.0,61.0,4.0,10.0,0.0,8.0,37.0,0.0456,Herb Haven,dried lavender,0
+ing_110,Wakame Seaweed,45.0,9.1,3.0,0.6,0.8,80.0,0.5,0.0398,Global Gourmet,wakame seaweed,0
+ing_111,Pomegranate Molasses,280.0,65.0,0.4,0.2,57.0,33.0,0.4,0.0284,Mediterranean Masters,pomegranate molasses,0
+ing_112,Fresh Curry Leaves,108.0,18.7,7.8,6.1,0.0,66.3,6.4,0.0329,Herb Haven,fresh curry leaves,1
+ing_113,Liquid Smoke,0.0,0.0,0.0,0.0,0.0,85.0,0.0,0.0276,Culinary Creations,liquid smoke,0
+ing_114,Fresh Lemongrass,99.0,25.3,1.8,0.5,3.0,70.6,3.2,0.0283,Global Gourmet,fresh lemongrass,0
+ing_115,Hemp Seeds,553.0,8.7,31.6,48.8,1.5,5.0,4.0,0.0351,Nutritional Necessities,hemp seeds,0
+ing_116,Pink Himalayan Salt,0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.0078,Spice Specialists,pink himalayan salt,0
+ing_117,Mustard Seeds,508.0,28.1,25.3,36.2,6.9,5.0,12.2,0.0215,Global Gourmet,mustard seeds,0
+ing_118,Dried Porcini Mushrooms,296.0,75.1,9.6,1.0,2.5,9.5,11.5,0.0693,Gourmet Goods,dried porcini mushrooms,0
+ing_119,Panko Breadcrumbs,364.0,72.5,13.0,1.9,6.9,9.7,4.0,0.0087,Global Gourmet,panko breadcrumbs,0
+ing_120,Fennel Seeds,345.0,39.74164,12.006079,11.322187,0.0,6.68693,30.24316,0.0245,Spice Specialists,fennel seeds,0
+ing_121,White Sesame Seeds,573.0,23.5,17.7,49.7,0.3,5.0,11.8,0.0218,Wholesome Wholesalers,white sesame seeds,0
+ing_122,Coconut Aminos,25.0,5.0,1.0,0.0,4.0,93.0,0.0,0.0219,Global Gourmet,coconut aminos,0
+ing_123,Dried Hibiscus Flowers,49.0,12.3,0.4,0.2,0.4,86.0,0.3,0.0355,Herb Haven,dried hibiscus flowers,0
+ing_124,Rye Flour,325.0,68.6,10.3,1.6,1.1,11.8,15.1,0.0063,Wholesome Wholesalers,rye flour,0
+ing_125,Gochujang Paste,212.0,46.0,6.2,3.3,34.0,37.0,1.6,0.0163,Global Gourmet,gochujang paste,0
+ing_126,Carob Powder,222.0,64.6165,3.3285093,0.5065123,49.2,2.6049204,28.94356,0.0176,Sweet Solutions,carob powder,0
+ing_127,Red Curry Paste,142.0,16.0,5.0,7.0,10.0,60.0,4.0,0.0207,Global Gourmet,red curry paste,0
+ing_128,Jackfruit,95.0,23.5,1.5,0.3,19.1,73.5,1.5,0.0137,Tropical Traders,jackfruit,0
+ing_129,Millet Flour,378.0,72.9,11.0,4.3,0.0,8.7,8.5,0.0102,Wholesome Wholesalers,millet flour,0
+ing_130,Freeze-dried Raspberries,243.0,57.0,7.0,2.0,43.0,2.0,25.0,0.0457,Fresh Finds,freeze dried raspberries,0
+ing_131,Dried Fenugreek Leaves,292.0,48.26446,20.661156,5.289256,0.0,5.2066116,20.57851,0.0386,Spice Specialists,dried fenugreek leaves,0
+ing_132,Rose Water,0.0,0.0,0.0,0.0,0.0,98.5,0.0,0.0347,Culinary Creations,rose water,0
+ing_133,Yellow Corn Meal,384.0,77.4,9.4,3.9,0.5,8.1,7.3,0.0064,Wholesome Wholesalers,yellow corn meal,0
+ing_134,Kelp Noodles,12.0,3.0,0.3,0.0,0.0,96.4,1.6,0.0185,Global Gourmet,kelp noodles,0
+ing_135,Almond Flour,579.0,21.6,21.2,49.9,4.4,4.7,12.5,0.0367,Wholesome Wholesalers,almond flour,0
+ing_136,Green Curry Paste,142.0,16.0,5.0,7.0,10.0,60.0,4.0,0.0211,Global Gourmet,green curry paste,0
+ing_137,Dried Kombu Seaweed,43.0,9.0,7.1,1.0,0.5,79.0,0.9,0.0413,Global Gourmet,dried kombu seaweed,1
+ing_138,Tamari Sauce,60.0,5.0,10.5,0.1,0.0,71.0,0.8,0.0138,Pantry Provisions,tamari sauce,0
+ing_139,Fresh Horseradish,48.0,11.3,1.2,0.7,2.0,85.8,3.3,0.0157,Global Gourmet,fresh horseradish,0
+ing_140,Chickpea Flour,387.0,58.0,22.0,6.7,11.0,7.6,10.8,0.0089,Wholesome Wholesalers,chickpea flour,0
+ing_141,Dried Ancho Chiles,282.0,44.444443,9.485094,4.742547,5.0,4.742547,36.585365,0.0298,Spice Specialists,dried ancho chiles,0
+ing_142,Black Garlic,149.2,33.1,6.4,0.5,1.0,58.6,2.1,0.0453,Gourmet Goods,black garlic,0
+ing_143,Za'atar Spice Blend,309.0,50.0,9.0,11.0,1.0,5.0,42.0,0.0325,Mediterranean Masters,za atar spice blend,0
+ing_144,Cacao Nibs,228.0,45.447414,15.384617,10.753532,1.8,2.3547883,26.059656,0.0221,Sweet Solutions,cacao nibs,1
+ing_145,Lupini Beans,114.0,16.4,12.5,2.9,2.3,65.1,5.4,0.0132,Mediterranean Masters,lupini beans,0
+ing_146,Black Rice,356.0,76.0,8.5,3.5,0.3,11.0,2.8,0.0174,Wholesome Wholesalers,black rice,0
+ing_147,Sumac Spice,312.0,69.2,3.0,8.0,0.7,5.8,20.0,0.0351,Mediterranean Masters,sumac spice,0
+ing_148,Acai Berry Powder,310.0,40.983604,6.557377,12.295082,2.0,4.0983605,36.065575,0.0742,Tropical Traders,acai berry powder,0
+ing_149,Brown Rice Syrup,310.0,78.5,0.0,0.0,55.0,21.5,0.0,0.0142,Sweet Solutions,brown rice syrup,0
+ing_150,Fresh Kaffir Lime Leaves,49.0,13.0,3.8,1.6,0.0,80.0,6.4,0.0425,Herb Haven,fresh kaffir lime leaves,1
+ing_151,Asafoetida Powder,297.0,67.5,4.0,1.1,0.0,5.4,4.1,0.0652,Spice Specialists,asafoetida powder,0
+ing_152,Dried Mulberries,340.0,76.0,9.2,3.0,54.0,10.0,2.5,0.0287,Fresh Finds,dried mulberries,0
+ing_153,Canned Artichoke Hearts,53.0,11.9,3.3,0.3,1.4,84.0,5.4,0.0163,Mediterranean Masters,canned artichoke hearts,0
+ing_154,Harissa Paste,75.0,6.0,2.0,5.0,4.0,80.0,1.5,0.0215,Mediterranean Masters,harissa paste,0
+ing_155,Lucuma Powder,320.0,74.0,4.0,2.0,53.0,9.0,9.0,0.0627,Sweet Solutions,lucuma powder,0
+ing_156,Fresh Tarragon,295.0,47.727272,17.19697,5.30303,0.0,7.5757575,22.196968,0.0368,Herb Haven,fresh tarragon,0
+ing_157,Sorghum Flour,382.0,77.0,9.0,3.3,1.3,8.0,6.0,0.0076,Wholesome Wholesalers,sorghum flour,0
+ing_158,Matcha Green Tea Powder,300.0,42.918457,24.320457,2.7181687,0.0,2.8612304,27.181688,0.0952,Pure Provisions,matcha green tea powder,0
+ing_159,Black Bean Paste,176.0,30.0,8.6,4.8,15.0,55.0,2.0,0.0137,Global Gourmet,black bean paste,0
+ing_160,Adzuki Beans,329.0,62.9,19.9,0.5,0.3,14.0,12.7,0.0093,Wholesome Wholesalers,adzuki beans,0
+ing_161,Dried Dulse Seaweed,18.0,3.5,1.7,0.6,0.0,85.0,0.3,0.0423,Global Gourmet,dried dulse seaweed,1
+ing_162,Habanero Pepper,120.0,8.8,4.0,7.0,5.0,80.0,6.6,0.0275,Spice Specialists,habanero pepper,0
+ing_163,Amchur Powder,292.0,70.2,3.1,3.9,45.7,8.0,9.4,0.0309,Global Gourmet,amchur powder,0
+ing_164,Spirulina Powder,290.0,24.0,57.0,8.0,3.0,7.0,8.0,0.0863,Nutritional Necessities,spirulina powder,0

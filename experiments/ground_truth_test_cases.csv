@@ -1,0 +1,21 @@
+query_ingredient,substitute_1,substitute_2,substitute_3,context,reason
+Greek Yogurt,Low-fat Yogurt,Cottage Cheese,Whole Milk,high protein dairy,Dairy products with similar protein and creamy texture
+Free-range Chicken,Grass-fed Beef,Wild Salmon,Plain Tofu,main protein,Lean protein sources for main dishes
+Extra Virgin Olive Oil,Flaxseed Oil,Coconut Milk,,cooking fat,Liquid fats for cooking and dressing
+Raw Honey,Maple Syrup,Brown Rice Syrup,Brown Sugar,natural sweetener,Natural liquid sweeteners
+Wild Rice,Brown Rice,Black Rice,Organic Quinoa,whole grain,Whole grain side dishes with similar nutrition
+Organic Spinach,Organic Kale,Swiss Chard,,leafy greens,Dark leafy greens with similar nutrition
+Raw Almonds,Roasted Peanuts,Cashew Nuts,Raw Walnuts,tree nuts,Nuts with similar fat and protein profile
+Wild Salmon,Canned Tuna,Free-range Chicken,,lean protein,Animal proteins high in protein low in fat
+Red Lentils,Green Lentils,Dried Chickpeas,Dried Black Beans,legume protein,Plant-based protein legumes
+Black Pepper Powder,Red Pepper Flakes,Cayenne Pepper,Smoked Paprika,spicy seasoning,Ground spices for heat and flavor
+Plain Tofu,Firm Tofu,Cottage Cheese,Greek Yogurt,high protein,High protein low carb foods
+Whole Wheat Flour,Buckwheat Flour,Rye Flour,Almond Flour,flour for baking,Alternative flours for baking
+Whole Milk,Oat Milk,Coconut Milk,Low-fat Yogurt,dairy/alternative,Liquid dairy and dairy alternatives
+Cottage Cheese,Greek Yogurt,Feta Cheese,Firm Tofu,high protein,High protein cultured/cheese products
+Coconut Milk,Whole Milk,Oat Milk,,creamy liquid,Creamy liquids for cooking and beverages
+Brown Rice,Wild Rice,Black Rice,Organic Quinoa,grain side,Whole grains for side dishes
+Maple Syrup,Raw Honey,Brown Rice Syrup,Brown Sugar,sweetener,Natural sweeteners for baking and topping
+Low-fat Yogurt,Greek Yogurt,Cottage Cheese,Whole Milk,dairy protein,Cultured dairy products
+Organic Quinoa,Brown Rice,Wild Rice,Pearl Barley,whole grain,Protein-rich whole grains
+Feta Cheese,Cottage Cheese,Greek Yogurt,,tangy dairy,Tangy cultured dairy products
